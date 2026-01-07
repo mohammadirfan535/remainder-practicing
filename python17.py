@@ -1,0 +1,9 @@
+family={"mastan","nowziya","irfan","rehan","salman"}
+print(family)
+print(type(family))
+print(family)
+print(family)
+print(family)
+x=frozenset(range(1,10))
+print(x)
+print(type(x))
